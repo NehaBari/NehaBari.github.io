@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - assets/constellation.js
 
 website:
   title: "Little Corner"
