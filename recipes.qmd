@@ -1,0 +1,44 @@
+
+
+---
+title: "From my kitchen"
+format:
+  html:
+    css: recipes.css
+    toc: false
+    page-layout: article
+---
+
+[← Back to homepage](index.html)
+
+Greetings, welcome to my lazy kitchen, where I will share receipes that helped me lose weight. 
+It is still a journey in progress. 
+
+I will list the macros and calories (~) per receipe along with ingredients and my lazy cooking methods.
+
+
+---
+
+Welcome to my little recipe collection.
+
+## Recipe collection
+
+::: {.panel-tabset}
+
+### Indian
+
+Recipes coming soon.
+
+### Fusion
+
+Recipes coming soon.
+
+### Breakfast
+
+Recipes coming soon.
+
+:::
+
+---
+
+*Always a work in progress.*
