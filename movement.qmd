@@ -27,7 +27,9 @@ balance and coordination.
 
 ### Skills and milestones
 
-Coming soon.
+- [x] Beginner — Completed
+- [x] Beginner 1 — Completed
+- [ ] Intermediate 1 — Almost completed
 
 ### Training notes
 
