@@ -1,0 +1,60 @@
+
+---
+title: "The joy of movement"
+format:
+  html:
+    css: recipes.css
+    toc: false
+    page-layout: article
+---
+
+[← Back to homepage](index.html)
+
+*Learning what my body can do.*
+
+---
+
+A little corner of my website dedicated to movement,
+strength and learning new physical skills. I have been training for almost 2 years now.
+
+
+::: {.panel-tabset}
+
+## Pole Fitness
+
+A discipline that combines strength, flexibility,
+balance and coordination.
+
+### Skills and milestones
+
+Coming soon.
+
+### Training notes
+
+Coming soon.
+
+## Gym
+
+My journey towards becoming stronger.
+
+### Strength goals
+
+Coming soon.
+
+### Training notes
+
+Coming soon.
+
+## Flexibility
+
+Working on mobility and flexibility.
+
+### Goals and progress
+
+Coming soon.
+
+:::
+
+---
+
+*Progress, not perfection.*
