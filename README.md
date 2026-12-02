@@ -28,8 +28,18 @@ Do this **only after reviewing the page for personal information**.
 
 The website will be at `https://YOUR_USERNAME.github.io`. GitHub Pages and a public GitHub repository disclose the chosen GitHub username; use a separate professional account if you want separation from your personal identity. Also enable GitHub's `noreply` commit email before your first public commit.
 
-## Notes
+####Notes
 
-- The cartoon-rabbit illustration is an original SVG homage, not official Bugs Bunny artwork.
-- This is an unofficial fan-made starter, not affiliated with Warner Bros.
-- This starter has not been published. Quarto is not installed in the build environment, so the Quarto render itself still needs local verification.
+Guru, my German Shepherd, is the website mascot.
+The interactive Journey page is built using React and JavaScript.
+The website draws inspiration from my favourite fictional worlds and is unofficial and unaffiliated.
+The website is published using Quarto and GitHub Pages.
+
+
+## Copyright and Usage
+
+© 2026 Neha Bari Tamboli. All rights reserved.
+
+My original website content, personal photographs, design, and source code may not be copied, modified, redistributed, or reused without prior written permission, except as permitted by applicable law.
+
+Third party software, libraries, and assets retain their respective licences and copyright notices.
