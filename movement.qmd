@@ -34,8 +34,10 @@ balance and coordination.
 ### Milestones — Poses Achieved (Non-Spins)
 
 - [x] Butterfly
-- [x] Crucifix
+- [x] Inverted Crucifix
 - [x] Martini
+- [x] Jasmine
+- [x] Superman
 - [x] Stargazer
 - [ ] Aerial Invert — Almost there!
 - [x] Headstand
