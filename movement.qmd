@@ -38,6 +38,7 @@ balance and coordination.
 - [x] Martini
 - [x] Jasmine
 - [x] Superman
+- [x] Fallen Angel
 - [x] Stargazer
 - [ ] Aerial Invert — Almost there!
 - [x] Headstand
